@@ -1,0 +1,3 @@
+application:
+  name: EduTrack
+  environment: production
