@@ -1,15 +1,20 @@
 def calcular_media(notas):
     if not notas:
-        return 0
+        return "0.0"
 
-    return sum(notas) / len(notas)
+    media = sum(notas) / len(notas)
+
+    # Correção de arredondamento
+    return f"{media:.1f}"
 
 
 def situacao_aluno(media):
-    if media >= 7:
+    media_numerica = float(media)
+
+    if media_numerica >= 7:
         return "Aprovado"
 
-    if media >= 5:
+    if media_numerica >= 5:
         return "Recuperação"
 
     return "Reprovado"
