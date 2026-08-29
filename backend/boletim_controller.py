@@ -8,10 +8,15 @@ def consultar_boletim(aluno_id):
     if not aluno:
         return {"erro": "Aluno não encontrado"}
 
-    return gerar_boletim(
+    boletim = gerar_boletim(
         aluno["nome"],
         aluno["notas"]
     )
+
+    # Ajuste de exibição solicitado para o boletim
+    boletim["media"] = f"{boletim['media']:.1f}"
+
+    return boletim
 
 
 if __name__ == "__main__":
