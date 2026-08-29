@@ -12,3 +12,4 @@ Sistema de gestão acadêmica utilizado para:
 Backend em Python.
 
 Mais informações serão adicionadas posteriormente.
+TODO: melhorar documentação
